@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.pyo
+.sdm_*.part*
+download_history.json
+active_downloads.json
+*.zip
+*.iso
+*.tar.*
+*.deb
+*.exe
+.env
+venv/
+.venv/
